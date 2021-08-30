@@ -33,3 +33,5 @@ Your browser will open an error page
 Look at the url and search for your code `...code=[WHAT_WE_ARE_SEARCHING_FOR]&scope=...`
 
 Copy/Paste this code to CMD and let the programm do the job
+
+Once you get the success message, you can close CMD and reload your Rainmeter Skin
