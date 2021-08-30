@@ -24,8 +24,7 @@ Enter client secret from your strava api page
 
 Copy/paste this link in your web browser : 
 
-`http://www.strava.com/oauth/authorize?client_id
-[WRITE_YOUR_CLIENT_ID_HERE]&response_type=code&redirect_uri=http://localhost/exchange_token&approval_prompt=force&scope=activity:read_all`
+`http://www.strava.com/oauth/authorize?client_id=[WRITE_YOUR_CLIENT_ID_HERE]&response_type=code&redirect_uri=http://localhost/exchange_token&approval_prompt=force&scope=activity:read_all`
 
 You'll acess an authorization page. Click _view data about your private activities_ **and** _Authorize_
 
