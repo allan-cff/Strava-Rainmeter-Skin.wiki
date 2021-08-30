@@ -22,7 +22,7 @@ Enter client secret from your strava api page
 
 # Get your strava api code
 
-Copy/paste this link in your web browser : 
+Copy/paste this link in your web browser : (same as the link given by the programm)
 
 `http://www.strava.com/oauth/authorize?client_id=[WRITE_YOUR_CLIENT_ID_HERE]&response_type=code&redirect_uri=http://localhost/exchange_token&approval_prompt=force&scope=activity:read_all`
 
