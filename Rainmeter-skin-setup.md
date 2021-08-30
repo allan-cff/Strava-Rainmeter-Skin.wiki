@@ -20,7 +20,7 @@ Enter client Id from your strava api page
 
 Enter client secret from your strava api page
 
-# Get my strava api code
+# Get your strava api code
 
 Copy/paste this link in your web browser : 
 
