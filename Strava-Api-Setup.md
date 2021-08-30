@@ -1,4 +1,4 @@
-# Create your own strava application : # 
+# Create your own strava application # 
 
 Log In and go to _settings_ -> _api_, or 
 https://www.strava.com/settings/api
